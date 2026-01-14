@@ -1,0 +1,9 @@
+{
+  "name": "HSE Insight Expert AI",
+  "description": "Hệ thống AI chuyên gia HSE 30 năm kinh nghiệm, tích hợp Google Workspace và NotebookLM.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
